@@ -85,6 +85,13 @@
     ul { padding-left: 22px; }
     li { margin-bottom: 10px; }
     .notice { margin-top: 28px; padding: 22px 26px; border-left: 3px solid var(--gold); background: rgba(213,180,119,.08); color: var(--muted); }
+    .release-notes { background: var(--background-secondary); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .release-entry { margin-top: 35px; padding: 30px 32px; background: var(--surface); border: 1px solid var(--border); border-radius: 10px; }
+    .release-entry-header { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 12px; border-bottom: 1px solid var(--border); padding-bottom: 16px; }
+    .release-version { color: var(--gold-light); font-size: 25px; }
+    .release-date { color: var(--gold); font-family: Arial, sans-serif; font-size: 12px; letter-spacing: 2px; text-transform: uppercase; }
+    .release-entry h3 { margin: 22px 0 12px; }
+    .release-entry ul { margin: 0; }
     .testflight {
       display: inline-block; margin: 10px 0 4px; padding: 10px 17px;
       border: 1px solid var(--border); border-radius: 6px; color: var(--gold-light);
@@ -111,6 +118,7 @@
       <a class="brand" href="index.html">RelicTrace</a>
       <nav>
         <a href="#join">Join</a>
+        <a href="#release-notes">Release Notes</a>
         <a href="#testflight">TestFlight</a>
         <a href="#what-we-need">What We Need</a>
         <a href="support.html">Support</a>
@@ -130,6 +138,25 @@
   </div>
 
   <main>
+    <section id="release-notes" class="release-notes">
+      <div class="section-label">Version History</div>
+      <h2>Release Notes</h2>
+      <p class="intro">A running record of the improvements, collections, and museum-inspired details shaping each beta release.</p>
+      <!-- Add future release-entry articles directly above the newest entry. Keep releases newest first. -->
+      <article class="release-entry">
+        <div class="release-entry-header">
+          <div class="release-version">Version 1.7.25 Release</div>
+          <div class="release-date">Current release</div>
+        </div>
+        <h3>Curated collections and Cabinets of Curiosity</h3>
+        <ul>
+          <li>Corrected Curated paid collection discovery.</li>
+          <li>Implemented paid collections for Cabinets of Curiosity.</li>
+          <li>Added Library Red to the RelicTrace theme.</li>
+        </ul>
+      </article>
+    </section>
+
     <section id="join">
       <div class="section-label">Version 1.7.x · iPhone Required</div>
       <h2>Join the Investigation</h2>
